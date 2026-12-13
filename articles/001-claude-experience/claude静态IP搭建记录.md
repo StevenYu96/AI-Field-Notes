@@ -44,7 +44,7 @@ Google 账号主要用于 Claude 注册，美区 Apple ID 则用于 App Store �
 
 5.  通过美区 Apple ID 完成 Pro 订阅。
 
-Google账号就不讲了，注册简单。美区 Apple ID 的注册过程中，我使用了 HeroSMS （https://hero-sms.com/）接收验证码，你也可以选其他接码平台。
+Google账号就不讲了，注册简单。美区 Apple ID 的注册过程中，我使用了 HeroSMS （<https://hero-sms.com/>）接收验证码，你也可以选其他接码平台。
 
 <img src="./media/image1.png" style="width:5.75972in;height:2.35139in" />
 
@@ -54,7 +54,7 @@ Google账号就不讲了，注册简单。美区 Apple ID 的注册过程中，�
 
 所以，长期使用的话，账号恢复方式一定要提前考虑，有固定的海外手机号更好了。
 
-Apple 礼品卡直接在官网买（https://www.apple.com/shop/gift-cards），填Apple ID对应的Google邮箱，充值之前确认地区和账号匹配。
+Apple 礼品卡直接在官网买（<https://www.apple.com/shop/gift-cards>），填Apple ID对应的Google邮箱，充值之前确认地区和账号匹配。
 
 <img src="./media/image2.png" style="width:5.76319in;height:1.83611in" />
 
@@ -70,7 +70,7 @@ Apple 礼品卡直接在官网买（https://www.apple.com/shop/gift-cards），�
 
 注册Claude账号也用邮箱+heroSMS验证手机号，与apple类似。
 
-最后一步，订阅pro，我看网上很多人说不要一创建账号就立刻订阅，要在free下问1-2天问题，再充值，这个大家自行考虑。订阅pro要在手机claude app上操作，新号没有填过账单地址，充值的时候会弹出填地址的页面，**此时一定要注意填写美国免税州的地址，否则每次要多花2\$左右**。俄勒冈州（OR）、特拉华州（DE）、蒙大拿州（MT）、新罕布什尔州（NH）和阿拉斯加州（AK）。可以用美国地址生成器生成真实地址（https://www.meiguodizhi.com/），直接填就可以了。
+最后一步，订阅pro，我看网上很多人说不要一创建账号就立刻订阅，要在free下问1-2天问题，再充值，这个大家自行考虑。订阅pro要在手机claude app上操作，新号没有填过账单地址，充值的时候会弹出填地址的页面，**此时一定要注意填写美国免税州的地址，否则每次要多花2\$左右**。俄勒冈州（OR）、特拉华州（DE）、蒙大拿州（MT）、新罕布什尔州（NH）和阿拉斯加州（AK）。可以用美国地址生成器生成真实地址（<https://www.meiguodizhi.com/>），直接填就可以了。
 
 <img src="./media/image5.png" style="width:5.76597in;height:6.64583in" />
 
@@ -90,7 +90,7 @@ VPS 本质上是一台远程服务器，可以自己部署和管理网络服务�
 
 后来我的想法是，没必要一上来就把事情搞复杂，先用简单的试一试。
 
-于是先尝试静态 IP，我用的IPRoyal的静态IP（https://dashboard.iproyal.com/），便宜并且支持支付宝直接付款，目前也没出问题，用IP检测网站查了也是ISP的。
+于是先尝试静态 IP，我用的IPRoyal的静态IP（<https://dashboard.iproyal.com/>），便宜并且支持支付宝直接付款，目前也没出问题，用IP检测网站查了也是ISP的。
 
 <img src="./media/image7.png" style="width:5.76458in;height:5.43819in" />
 
